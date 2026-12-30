@@ -24,9 +24,9 @@ An independent credit risk analytics project examining borrower repayment behavi
 
 ## Project Deliverables
 
-- Three-page Power BI dashboard
-- SQL queries and validated risk calculations
-- Analytical report with combined risk analysis, business recommendations and limitations
+- [Power BI Dashboard](Credit%20Risk%20Dashboard.pdf)
+- [Analytical Report](Credit_Risk_Loan_Portfolio_Analysis_Report.docx)
+- [SQL Queries](PROJECT%201.sql)
 
 ## Data Quality & Limitations
 
