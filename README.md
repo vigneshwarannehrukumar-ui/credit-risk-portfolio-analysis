@@ -26,11 +26,6 @@ An independent credit risk analytics project examining borrower repayment behavi
 - **Affordability:** Higher DTI and lower income were associated with higher charge-off rates.
 - **Portfolio Concentration:** Debt consolidation accounted for 55.33% of original lending associated with charge-offs.
 
-## Project Deliverables
-
-- [Power BI Dashboard](Credit%20Risk%20Dashboard.pdf)
-- [Analytical Report](Credit_Risk_Loan_Portfolio_Analysis_Report.docx)
-- [SQL Queries](PROJECT%201.sql)
 
 ## Data Quality & Limitations
 
