@@ -4,7 +4,11 @@ An independent credit risk analytics project examining borrower repayment behavi
 
 **Tools:** MySQL, Excel, Power Query, DAX and Power BI.
 
-## Portfolio Summary
+## Project Deliverables
+
+- [Power BI Dashboard](Credit%20Risk%20Dashboard.pdf)
+- [Analytical Report](Credit_Risk_Loan_Portfolio_Analysis_Report.pdf)
+- [SQL Queries](Credit_Risk_Analysis.sql)
 
 | Metric | Result |
 |---|---:|
